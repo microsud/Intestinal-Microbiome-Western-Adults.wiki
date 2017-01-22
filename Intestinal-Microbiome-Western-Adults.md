@@ -1,14 +1,1 @@
-# Welcome to the Intestinal-Microbiome-Western-Adults wiki!
-
-In this wiki-page, I will make an attempt to simplify the content of the review "Intestinal microbiome landscaping: Insight in community assemblage and implications for microbial modulation strategies" for a more general audience.
-
-The human body does not belong to humans alone, it also belongs to the millions of microbes in and on the body. As with classifying the human population (like nationality, ethnic, etc), scientist also classify the microbes into different domains, Bacteria, Archaea, (micro) eukaryotes and viruses. Of these, bacteria are one of the major players who can influence our health.    
-In the past few decades, scientists have realized that we need to take care of our microbes to help maintain a good health. For many years now there have been several probiotics (live bacteria containing drinks such as yogurt) are available in the markets.  However, these mainly consists of few types of bacterial combinations. Now we know that the human gastrointestinal tract (gut) is the home to more than 1000 types of bacteria and that they in combination can be more useful to our health. In the review, we address this topic and discuss how we can develop the next generation of microbiome therapeutics.   
-## Core microbiome  
-Firstly, we suggest identifying the bacterial groups that are most commonly detected in the gut of majority of individuals. We may consider these bacterial groups as the ones that have been selected by our human body over 1000's of years for a reason. For this, we survey the fecal samples of 1006 adults across the European continent and U.S.A. We then identified that 34 bacterial groups are shared by more than 90% of the adults we had investigated. We consider these 34 bacterial groups as the "core" members in the human gut. We also looked at the nearly complete DNA sequence (Genomes) of these core bacteria to check for their functional abilities and observed that they can carry out the majority of central functions in gut (like assist in digesting complex dietary contents, produce useful chemicals). Thus, we think that these are potential candidates for creating a mixture of next generation of probiotics.  
-## Alternative stable states
-We also look at the gut as an ecosystem. We all know about forest, these consists of different types of trees, animals, water bodies, and landscapes. Similarly, the human gut also has different types of bacteria, food sources, and locations. The combinations of bacteria can be different in different individuals depending on their life-style, dietary habits, and health condition. However, certain individuals may also share similar combinations. Also, when we are unhealthy the combinations might change drastically. These we consider as the alternative stable states, meaning that the there can be several possible combinations of bacteria and that these combinations might hold key to the information regarding our health status. 
-
-## How to use this knowledge?  
-..... to be resumed soon!
-
+Files and scripts
